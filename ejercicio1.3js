@@ -1,0 +1,16 @@
+let puntaje = 10;
+console.log("Valor inicial de let:", puntaje);
+puntaje = 20;
+console.log("Primer cambio:", puntaje);
+puntaje = 30;
+console.log("Segundo cambio:", puntaje);
+
+const limite = 100;
+try {
+  limite = 200;
+} catch (error) {
+  console.log("No se pudo cambiar const:", error.message);
+}
+
+// Observación: let permite reasignar su valor; const no. Al intentar reasignar
+// una constante, JavaScript produce un error de asignación.

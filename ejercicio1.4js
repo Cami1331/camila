@@ -1,0 +1,14 @@
+let precio = "350";
+console.log("Paso 1 - precio original:", precio, "| tipo:", typeof precio);
+
+precio = Number(precio);
+console.log("Paso 2 - convertido a número:", precio, "| tipo:", typeof precio);
+
+precio = precio + 100;
+console.log("Paso 3 - sumando 100:", precio, "| tipo:", typeof precio);
+
+precio = String(precio);
+console.log("Paso 4 - convertido a string:", precio, "| tipo:", typeof precio);
+
+precio = precio + " pesos colombianos";
+console.log("Paso 5 - resultado final:", precio, "| tipo:", typeof precio);

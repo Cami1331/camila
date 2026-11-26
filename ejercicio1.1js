@@ -1,0 +1,7 @@
+var nombre = "Asistente de IA";
+let edad = null; // No tengo una edad humana
+const ciudad = "No tengo una ciudad";
+
+console.log(`Mi nombre es ${nombre}.`);
+console.log(`Mi edad es ${edad ?? "no aplicable"}.`);
+console.log(`Mi ciudad es ${ciudad}.`);

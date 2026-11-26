@@ -1,0 +1,8 @@
+let frase = "  Bienvenidos al taller de JavaScript  ";
+
+console.log("En mayúsculas:", frase.toUpperCase());
+console.log("En minúsculas:", frase.toLowerCase());
+
+const fraseRecortada = frase.trim();
+console.log("Sin espacios al inicio y al final:", fraseRecortada);
+console.log("Longitud después de recortarla:", fraseRecortada.length);

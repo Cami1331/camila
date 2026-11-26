@@ -1,0 +1,18 @@
+let contador = 10;
+console.log("Valor inicial:", contador);
+
+console.log("Prefijo ++contador:", ++contador);
+
+console.log("Sufijo contador++ devuelve:", contador++);
+console.log("Valor después de contador++:", contador);
+
+console.log("Prefijo --contador:", --contador);
+
+console.log("Sufijo contador-- devuelve:", contador--);
+console.log("Valor después de contador--:", contador);
+
+// Con el prefijo, primero se actualiza contador y se devuelve el valor nuevo.
+// Con el sufijo, se devuelve el valor actual y luego se actualiza contador.
+
+const temperatura = 32;
+console.log(temperatura > 30 ? "Hace calor" : "Clima agradable");

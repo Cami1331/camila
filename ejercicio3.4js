@@ -1,0 +1,7 @@
+const frase = "JavaScript es difícil";
+
+const palabra = frase.slice(14);
+console.log("Palabra extraída:", palabra);
+
+const fraseReemplazada = frase.replace("difícil", "poderoso");
+console.log("Frase modificada:", fraseReemplazada);
